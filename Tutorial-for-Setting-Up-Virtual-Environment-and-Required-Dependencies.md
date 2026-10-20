@@ -1,5 +1,5 @@
-# Using Conda 
-## Setting up virtual environment and installing required dependencies using `requirements.txt` or `idl.yaml`
+## Using Conda 
+### Setting up virtual environment and installing required dependencies using `requirements.txt` or `idl.yaml`
 To create a virtual environment using a dependency file (e.g., requirements.txt or idl.yaml), make sure you are in the directory with the file. Then, create the environment using the following commands:
 
 `conda create --file idl.yaml --name myenv`
@@ -8,7 +8,7 @@ or
 
 If you edited the filename included in the installation package, replace _idl.yaml_ or _requirements.txt_ with the updated filename. 
 
-## Manually setting up virtual environment and installing required dependencies
+### Manually setting up virtual environment and installing required dependencies
 We are going to create a virtual environment, which is an isolated setup of python for a specific project. This way it will not mess up the python version and packages that you may have installed for other projects that could cause issues.
 
 `conda create --name myenv python==3.9` 
@@ -33,8 +33,9 @@ More information about setting up virtual environments and installing packages u
 * Setting up and activating virtual environment
 * [Installing packages using conda](https://www.anaconda.com/docs/getting-started/working-with-conda/packages/install-packages)
 
-# Using pip 
-## Manually setting up virtual environment and installing required dependencies
+## Using pip 
+### Manually setting up virtual environment and installing required dependencies
+If you used conda to set up a virtual environment successfully, you do not need to follow the following instructions. 
 ```
 virtualenv myenv --python=python3.x
 python3.x -m venv myenv
