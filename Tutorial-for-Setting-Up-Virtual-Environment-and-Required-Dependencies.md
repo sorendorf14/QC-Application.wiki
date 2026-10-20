@@ -9,6 +9,8 @@ or
 If you edited the filename included in the installation package, replace _idl.yaml_ or _requirements.txt_ with the updated filename. 
 
 ## Manually setting up virtual environment and installing required dependencies
+We are going to create a virtual environment, which is an isolated setup of python for a specific project. This way it will not mess up the python version and packages that you may have installed for other projects that could cause issues.
+
 `conda create --name myenv python==3.9` 
 
 where `myenv` is the name you choose for your virtual environment. The python version can be any version >= 3.8.
@@ -40,6 +42,7 @@ python3.x -m venv myenv
 Where the `x` is the python version you wish to install. **NOTE: Dash requires Python v3.8 or later**
 
 Activate the environment so you can install packages. 
+
 `source venv/bin/activate`
 
 Install the required packages.
