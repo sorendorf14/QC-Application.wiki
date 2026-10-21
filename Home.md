@@ -2,7 +2,7 @@
 
 This page includes all Quality Control Application Information and Tutorials
 
- QC Application Code Releases
+ QC Application Code Releases (link()
 
 ## QC Application User Documentation
 * setup/installation
