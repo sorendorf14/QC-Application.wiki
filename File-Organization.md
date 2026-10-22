@@ -1,4 +1,4 @@
 filenames.csv explanation 
 
 maybe a picture on how everything goes 
-<img width="1000" height="500" alt="Picture1" src="https://github.com/user-attachments/assets/6e47fc36-31c9-4295-8b80-03dbd0538d8a" />
+<img width="1000" height="500" alt="qc_code_workflow" src="https://github.com/user-attachments/assets/522f64b0-7b04-46dd-bfe2-9620d35fc99a" />
