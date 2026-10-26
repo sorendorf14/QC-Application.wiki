@@ -1,6 +1,8 @@
 fdfd
 running standard
-In terminal, activate the virtual environment if it is not already activated, where `myenv` is your virtual environment. 
+# Running QC Application 
+
+In terminal, activate the virtual environment if it is not already activated, where `myenv` is your virtual environment. If you do not have a virtual environment set up, see wiki page ##########. 
 
 Using conda:
 
@@ -12,8 +14,32 @@ Using pip:
 
 `python3.x -m venv myenv`
 
+If you haven't changed file paths in `cal_file_setup.py` and `filenames.csv`, change them following the instructions in wiki page ~!!!!~~!E@#. 
+
+Once you activate the environment and ensure the directories are correct, type the following in the terminal
+
+`python run_all_qc.py`
+
+If the code begins to run successfully, an input prompt should appear on the screen asking you to enter the station name. Enter the station name to match the value within `id.dat`. There will be a variety of prompts depending on the answers for the prompts. The standard prompts will next you will input the numeric station ID (e.g., 08901, 99601), the month (MM), and the year (YYYY). 
+
+Next, the input will ask if you want to plot the end of the previous month (prev), the beginning of the next month (next), both, or neither (none). This will plot the last three days of the previous month (if you select prev or both), or the beginning three days of the next month (if you select next or both). This is done to check the ends of the months to make sure that there is consistency between the months. Make sure that you have a `*.r` and `*.10` file, a `*.csv` if using the tall tower QC, or a `*raw.txt` file if you are reloading the data for the previous/next months located in the proper directory. Make sure the directories are correct in run_all_qc.py when you are editing the file paths. If you made edits to the code to input different files that match yours, make sure you have those files for the previous/next months. 
+
+
+
+
 running reload
+
+After all the prompts are entered, the terminal will look like the following if you successfully ran the code. If there is an error, look to the troubleshooting section for further help.
 
 running tall tower 
 
 running reload tall tower 
+
+If you enter a Tall Tower station ID, the next prompt will ask if you want to create a `.r` and a `.10` file. This will run a separate code that outputs a standard `.r` and `.10` file, a `.csv` file with all the data, and a `.r` file with all the data. If you are QCing this for the first time, you will need to create the files (type _yes_). If you already created these files and are happy with them, you do not need to recreate them (type _no_)
+
+
+Copy the URL listed in the terminal (look at the red box below). Mine reads [http://127.0.0.1:8871/](http://127.0.0.1:8897/). Open an internet window (does not need to be connected to WiFi) and paste the URL. The beginning of the link will be the same every time ([http://127.0.0.1:](http://127.0.0.1:8897/)), but the port number (8871) will change depending on the code or if you change the port number (e.g., [http://127.0.0.1:8867/](http://127.0.0.1:8897/))
+
+
+There are further instructions on how to use the app below. When you are finished with the app, navigate to the terminal/PowerShell Prompt window and press `Ctrl` and `C` at the same time. This will properly close the app and you will be able to type in the terminal window. 
+
