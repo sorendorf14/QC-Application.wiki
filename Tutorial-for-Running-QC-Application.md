@@ -47,3 +47,9 @@ There are further instructions on how to use the app below. When you are finishe
 <img width="577" height="256" alt="Screenshot 2026-10-26 at 12 18 33" src="https://github.com/user-attachments/assets/2401e6c1-22b1-4ef0-9036-daf1947b3d1e" />
 
 
+wind direction removal removes wind speed and vice versa
+
+temperature removal removes delta T and vice versa
+
+
+
