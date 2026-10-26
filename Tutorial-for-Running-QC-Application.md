@@ -22,6 +22,8 @@ Once you activate the environment and ensure the directories are correct, type t
 
 If the code begins to run successfully, an input prompt should appear on the screen asking you to enter the station name. Enter the station name to match the value within `id.dat`. There will be a variety of prompts depending on the answers for the prompts. The standard prompts will next you will input the numeric station ID (e.g., 08901, 99601), the month (MM), and the year (YYYY). 
 
+<img width="568" height="157" alt="Screenshot 2026-10-26 at 11 58 14" src="https://github.com/user-attachments/assets/ed2164ed-ead1-4d3c-b06b-4d5929f6a50c" />
+
 Next, the input will ask if you want to plot the end of the previous month (prev), the beginning of the next month (next), both, or neither (none). This will plot the last three days of the previous month (if you select prev or both), or the beginning three days of the next month (if you select next or both). This is done to check the ends of the months to make sure that there is consistency between the months. Make sure that you have a `*.r` and `*.10` file, a `*.csv` if using the tall tower QC, or a `*raw.txt` file if you are reloading the data for the previous/next months located in the proper directory. Make sure the directories are correct in run_all_qc.py when you are editing the file paths. If you made edits to the code to input different files that match yours, make sure you have those files for the previous/next months. 
 
 
@@ -42,4 +44,6 @@ Copy the URL listed in the terminal (look at the red box below). Mine reads [htt
 
 
 There are further instructions on how to use the app below. When you are finished with the app, navigate to the terminal/PowerShell Prompt window and press `Ctrl` and `C` at the same time. This will properly close the app and you will be able to type in the terminal window. 
+<img width="577" height="256" alt="Screenshot 2026-10-26 at 12 18 33" src="https://github.com/user-attachments/assets/2401e6c1-22b1-4ef0-9036-daf1947b3d1e" />
+
 
