@@ -21,7 +21,7 @@ Explanation of the file paths and what to change in `filenames.csv`. `filenames.
 * **year** - QC year in YYYY format from input
 * **year_abv** - abbreviated QC year with last two values of year in YY format
 
-**IMPORTANT: Please change bolded and italicized sections of the file paths to your directories (rows 1-7). Also, please create folders to match the output data into the folders (e.g., _raw_,_q10_).** If you have already used the IDL program to QC AWS data, you likely already have them, so you do not need to recreate them (unless you are placing this in a different directory).
+**IMPORTANT: Please change bolded and italicized sections of the file paths to your directories (rows 1-7). Also, please create folders to match the output data into the folders (e.g., _raw_,_q10_).** If you have already used the IDL program to QC AWS data, you likely already have them, so you do not need to recreate them (unless you are placing this in a different directory). Make sure you **do not** add quotes around the file paths.
 
 | File Path Variable Name  | Explanation | Example Path |
 | ------------- | ------------- | ------------- |
