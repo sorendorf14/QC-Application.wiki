@@ -1,6 +1,7 @@
 # MacOS/Unix Tutorial
 
 ## Using Conda 
+
 ### Setting up virtual environment and installing required dependencies using `requirements.txt` or `idl.yaml`
 This tutorial was set up for unix/MacOS. There are separate sections for Windows OS. 
 To create a virtual environment using a dependency file (e.g., requirements.txt or idl.yaml), make sure you are in the directory with the file. Then, create the environment using the following commands:
