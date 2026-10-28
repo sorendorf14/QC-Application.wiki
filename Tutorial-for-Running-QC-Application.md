@@ -1,5 +1,6 @@
-fdfd
-running standard
+This wiki page will detail how to run the quality control application. This page assumes that you have already completed steps # - # in the tutorial. If you have not already gone through these tutorials, please go to the following wiki pages. 
+
+
 # Running QC Application 
 
 In terminal, activate the virtual environment if it is not already activated, where `myenv` is your virtual environment. If you do not have a virtual environment set up, see wiki page ##########. 
