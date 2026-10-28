@@ -1,6 +1,6 @@
 # Welcome to the QC-Application github wiki! 
 
-This page includes all Quality Control Application Information and Tutorials
+This page includes information and tutorials for the Quality Control (QC) application. 
 
 [QC Application Code Releases](https://github.com/sorendorf14/QC-Application) 
 
