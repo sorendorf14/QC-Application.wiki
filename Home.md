@@ -28,6 +28,7 @@ Cloning this repository
 - SSH: `git@github.com:sorendorf14/QC-Application.git`
 - GitHub Command Line Interface: `gh repo clone sorendorf14/QC-Application`
 - [Download repository as zip file](https://github.com/sorendorf14/QC-Application/archive/refs/heads/main.zip)
+
 **More Information**
 - [Git Information](https://docs.github.com/en/get-started/using-git)
 - [Cloning a Repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository)
