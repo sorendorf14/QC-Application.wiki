@@ -1,6 +1,6 @@
 # Welcome to the QC-Application github wiki! 
 
-This page includes information and tutorials for the [Quality Control (QC) application](https://github.com/sorendorf14/QC-Application). 
+This page includes information and tutorials for the Automatic Weather Station [Quality Control (QC) application](https://github.com/sorendorf14/QC-Application). 
 
 ## QC Application User Documentation
 ### Tutorials
