@@ -23,7 +23,8 @@ contact ..........
 
 
 ## Git Information
-Cloning this repository
+
+**Cloning this repository**
 - https clone: `https://github.com/sorendorf14/QC-Application.git`
 - SSH: `git@github.com:sorendorf14/QC-Application.git`
 - GitHub Command Line Interface: `gh repo clone sorendorf14/QC-Application`
