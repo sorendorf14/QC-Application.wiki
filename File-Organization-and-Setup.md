@@ -57,6 +57,6 @@ In `filenames.csv` change the file paths of `base_path` (row 1) to a generic bas
 
 Change the file path in **line 24** in `cal_file_setup.py` to where `filenames.csv` is located.
 
-There are examples of input files from AMRDC's AWS that the code is built off of located in the [input files](https://github.com/sorendorf14/QC-Application/tree/main/input_files) folder. There is more information about the files in the folder's readme. The code is set up to read in this format. Make sure to have input files in the same file format and file naming scheme if you are not altering the code to match your files. 
+There are examples of input files from AMRDC's AWS that the code is built off of located in the [input files](https://github.com/sorendorf14/QC-Application/tree/main/input_files) folder. There is more information about the files in the folder's readme. The code is set up to read in this format. Make sure to have input files in the same file format and file naming scheme if you are not altering the code to match your files. Missing data are represented by values of 444.0.
 
-After all of your input files are set up, `cal_file_setup.py`, and `filenames.csv` are changed to reflect your directories and setup, you are now ready to run the code!
+After all of your input files are set up and `cal_file_setup.py` and `filenames.csv` are changed to reflect your directories and setup, you are now ready to run the code!
