@@ -45,12 +45,22 @@ Copy the URL listed in the terminal (look at the red box below). Mine reads [htt
 
 
 There are further instructions on how to use the app below. When you are finished with the app, navigate to the terminal/PowerShell Prompt window and press `Ctrl` and `C` at the same time. This will properly close the app and you will be able to type in the terminal window. 
-<img width="577" height="256" alt="Screenshot 2026-10-26 at 12 18 33" src="https://github.com/user-attachments/assets/2401e6c1-22b1-4ef0-9036-daf1947b3d1e" />
 
 
 wind direction removal removes wind speed and vice versa
+<img width="371" height="70" alt="terminal_input" src="https://github.com/user-attachments/assets/226cd657-d2b6-450f-8187-a15c5077a603" />
+
+<img width="603" height="183" alt="nextmonth_qx" src="https://github.com/user-attachments/assets/a2f36d57-0a6c-4175-9bc6-557013aec8e8" />
+<img width="609" height="186" alt="prevmonth_qc" src="https://github.com/user-attachments/assets/7019acac-d56b-4fcc-9b10-c99c31c97251" />
 
 temperature removal removes delta T and vice versa
+<img width="604" height="186" alt="bothmonths_QC" src="https://github.com/user-attachments/assets/892fd773-60e5-41d6-9354-f63bc96e55a5" />
+
 http://127.0.0.1:8871/
+
+<img width="285" height="87" alt="dash_output_terminal" src="https://github.com/user-attachments/assets/0359d70a-e9cc-483b-b170-74ad13715a46" />
+
+
+If you have used IDL for QCing before, the raw files that were output by IDL can still be reloaded in this app!
 
 
