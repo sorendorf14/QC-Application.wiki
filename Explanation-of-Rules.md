@@ -12,7 +12,7 @@ Loop through the following list: `[T1, T2, T3, T4, T5, T6]` For this exercise we
 
 `Prev_Dif = |T3 - T2|, Next_Dif = |T4 - T3|`
 
-If Prev_Dif > 2 **AND** Next_Dif > 2, mark the data point with a magenta color. 
+If `Prev_Dif > 2` **AND** `Next_Dif > 2`, mark the data point with a magenta color. 
 
 **NOTE**: The values colored in a magenta color are NOT removed automatically! You have to select the data following (wiki about removing data) to remove it. The raw output file will save which data were removed that were marked as a 'rule' data point and which were not marked as a 'rule.' This is done for the entire series of variables, but there are different thresholds and methods listed in each section. 
 
@@ -35,6 +35,4 @@ Difference between the previous **and** next data point is greater than 5% (abso
 ### delta T
 
 Difference between the previous **and** next data point is greater than 4 degrees Celsius (absolute value).
-
-
 
