@@ -27,6 +27,7 @@ If the code begins to run successfully, an input prompt should appear on the scr
 
 Next, the input will ask if you want to plot the end of the previous month (prev), the beginning of the next month (next), both, or neither (none). This will plot the last three days of the previous month (if you select prev or both), or the beginning three days of the next month (if you select next or both). This is done to check the ends of the months to make sure that there is consistency between the months. Make sure that you have a `*.r` and `*.10` file, a `*.csv` if using the tall tower QC, or a `*raw.txt` file if you are reloading the data for the previous/next months located in the proper directory. Make sure the directories are correct in run_all_qc.py when you are editing the file paths. If you made edits to the code to input different files that match yours, make sure you have those files for the previous/next months. 
 
+<img width="441" height="86" alt="changelog" src="https://github.com/user-attachments/assets/d5263e20-eb9d-4e06-8a04-544c1ebe6515" />
 
 
 
@@ -59,8 +60,11 @@ temperature removal removes delta T and vice versa
 http://127.0.0.1:8871/
 
 <img width="285" height="87" alt="dash_output_terminal" src="https://github.com/user-attachments/assets/0359d70a-e9cc-483b-b170-74ad13715a46" />
+<img width="610" height="249" alt="paneltemp_temp_example" src="https://github.com/user-attachments/assets/d9acfeff-91c1-4ef8-8a0c-42c0609f88b9" />
 
 
 If you have used IDL for QCing before, the raw files that were output by IDL can still be reloaded in this app!
 
+<img width="953" height="291" alt="qcreload_prestemp" src="https://github.com/user-attachments/assets/993addc3-3e7a-41c7-ab98-de2482bffd46" />
+<img width="960" height="281" alt="qcreload_temp_wspd_wdir" src="https://github.com/user-attachments/assets/be35b4bf-8cff-42c4-b0cc-d48e1d26ed91" />
 
