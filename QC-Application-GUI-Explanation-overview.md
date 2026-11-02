@@ -1,8 +1,8 @@
 center date will do 1 day if none selected (defauult)
 
 hover panel 
+<img width="139" height="110" alt="hover_panel" src="https://github.com/user-attachments/assets/b306dfee-53de-4cdc-b639-cceba08f7f53" />
 
-<img width="283" height="233" alt="hover_panel" src="https://github.com/user-attachments/assets/16133233-0c2c-4ed9-a4da-681a62f7f9d2" />
 
 Figure x: hover panel 
 
