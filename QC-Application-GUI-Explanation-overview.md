@@ -1,4 +1,4 @@
-
+center date will do 1 day if none selected (defauult)
 
 hover panel 
 
