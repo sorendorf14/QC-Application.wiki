@@ -1,4 +1,4 @@
-After following the tutorial for running the QC app and you copy and paste the weblink that was output into a internet tab, if it works, oyu should see the following page (called the graphical user interface or GUI). This page will go over what each part of the GUI is and how to work it. 
+After following the [tutorial for running the QC app](https://github.com/sorendorf14/QC-Application/wiki/Tutorial-for-Running-QC-Application) and you copy and paste the weblink that was output into a internet tab, if it works, oyu should see the following page (called the graphical user interface or GUI). This page will go over what each part of the GUI is and how to work it. 
 
 <img width="602" height="341" alt="std_entireapp_zoomout" src="https://github.com/user-attachments/assets/69042d0f-a91c-4ff6-93db-fda06a32abef" />
 _Fig 1: the entire GUI _
