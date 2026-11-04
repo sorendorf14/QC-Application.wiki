@@ -1,8 +1,48 @@
+
+
+
+
+
+
+<img width="602" height="341" alt="std_entireapp_zoomout" src="https://github.com/user-attachments/assets/69042d0f-a91c-4ff6-93db-fda06a32abef" />
+
+
+
+
+
+
+
+
 center date will do 1 day if none selected (defauult)
+<img width="519" height="215" alt="toppartofapp_infopanel" src="https://github.com/user-attachments/assets/99bcc595-40ba-421b-bf8c-c42573bc3169" />
+<img width="567" height="48" alt="save_data_panel" src="https://github.com/user-attachments/assets/562dc500-660e-4563-8c4a-74a44b46d770" />
+<img width="953" height="291" alt="qcreload_prestemp" src="https://github.com/user-attachments/assets/42fc744a-56ee-4b60-a903-f417087c0538" />
 
 hover panel 
 <img width="139" height="110" alt="hover_panel" src="https://github.com/user-attachments/assets/b306dfee-53de-4cdc-b639-cceba08f7f53" />
+<img width="592" height="153" alt="inputdata_missingstninfo" src="https://github.com/user-attachments/assets/cbf8ccbf-3d78-4a4c-8ff5-8d98af50ef72" />
+<img width="623" height="61" alt="inputdata_both" src="https://github.com/user-attachments/assets/408eb39a-7827-4998-b839-57f6ba31b01f" />
+<img width="622" height="62" alt="inputdata_prevmonth" src="https://github.com/user-attachments/assets/07663996-afee-4f49-ba88-7f2bca19046a" />
+<img width="623" height="72" alt="inputdata_reload" src="https://github.com/user-attachments/assets/b934ecbf-c534-4dc9-92ee-0778fade6fa5" />
+<img width="131" height="27" alt="lasso_icon" src="https://github.com/user-attachments/assets/04950c3e-f375-4d48-a25f-a4d862e715f6" />
+<img width="134" height="29" alt="pan_icon" src="https://github.com/user-attachments/assets/1e083861-1c11-4c4c-b6bc-fbfe2144bd3d" />
+<img width="953" height="291" alt="qcreload_prestemp" src="https://github.com/user-attachments/assets/4dd41cc8-8c57-4319-8871-8c2cb9397b78" />
+<img width="131" height="29" alt="zoom_icon" src="https://github.com/user-attachments/assets/757de9a8-4acd-4402-a048-563feb306744" />
 
+<img width="960" height="281" alt="qcreload_temp_wspd_wdir" src="https://github.com/user-attachments/assets/1cd8dd2e-76a6-44b2-b52f-6052005ba709" />
+<img width="131" height="27" alt="resetaxes_img" src="https://github.com/user-attachments/assets/13449502-95df-48f2-9068-6ff6ef9a618c" />
+<img width="4400" height="2850" alt="rm_rules_zoom" src="https://github.com/user-attachments/assets/4041b2f6-2f5f-4f4e-84b9-75df7568fbe1" />
+<img width="612" height="233" alt="zoom1_startmonth" src="https://github.com/user-attachments/assets/968e7847-758e-4174-949e-5b0ae78bcdf0" />
+<img width="131" height="29" alt="zoomin_icon" src="https://github.com/user-attachments/assets/f323e65f-bbb7-4ddc-a657-b04d3d055102" />
+<img width="133" height="28" alt="zoomout_icon" src="https://github.com/user-attachments/assets/b54d2586-cd06-49c3-8371-41a88060f760" />
+
+<img width="567" height="48" alt="save_data_panel" src="https://github.com/user-attachments/assets/de58b88e-b9eb-49d5-a922-5d7e10f49d6d" />
+
+<img width="603" height="183" alt="nextmonth_qx" src="https://github.com/user-attachments/assets/e8306608-f7b0-4119-babb-7d4d51fddcac" />
+<img width="610" height="249" alt="paneltemp_temp_example" src="https://github.com/user-attachments/assets/f8af9cf9-88d5-447f-820b-05c132bcf3be" />
+<img width="612" height="246" alt="plotly_markersize2" src="https://github.com/user-attachments/assets/98055951-c394-4b37-9819-cfb768458961" />
+<img width="609" height="234" alt="plotly_markersize16" src="https://github.com/user-attachments/assets/0414ca73-5f1e-47bf-953b-1ce1ed399f1d" />
+<img width="609" height="186" alt="prevmonth_qc" src="https://github.com/user-attachments/assets/43db08a5-6a14-4fd4-98f0-e2d5e4345b22" />
 
 Figure x: hover panel 
 
