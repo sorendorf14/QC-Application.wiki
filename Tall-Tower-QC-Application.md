@@ -1,4 +1,5 @@
 The overall setup of the tall tower version of the QC app is the same as the standard version. However, since there are multiple instruments at different levels on AMRDC's tall towers, the option to plot all variables at all levels is available for tall tower. This wiki will mainly be discussing the differences in the GUI of the tall tower app. 
+<img width="603" height="335" alt="tt_entireapp_zoomout" src="https://github.com/user-attachments/assets/0806d52b-afde-4764-8dc3-ca1fd4587527" />
 
 
 <img width="738" height="38" alt="tt_changelog" src="https://github.com/user-attachments/assets/918650df-191a-46f4-b139-f33a3fb75939" />
