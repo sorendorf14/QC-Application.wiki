@@ -16,6 +16,7 @@ This page includes information and tutorials for the Automatic Weather Station [
 - [Trouble Shooting](https://github.com/sorendorf14/QC-Application/wiki/Troubleshooting)
 - [Input File Information](https://github.com/sorendorf14/QC-Application/blob/main/input_files/README.md)
 - [Output File Information](https://github.com/sorendorf14/QC-Application/blob/main/output_files/README.md)
+- [Rules](https://github.com/sorendorf14/QC-Application/wiki/Explanation-of-Rules)
 
 ## QC Application User Support Information
 
