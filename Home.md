@@ -11,7 +11,7 @@ This page includes information and tutorials for the Automatic Weather Station [
 
 
 ### Useful Information
-- [Standard vs Tall Tower](https://github.com/sorendorf14/QC-Application/wiki/Standard-QC-Application-versus-Tall-Tower-QC-Application)
+- [Standard vs Tall Tower](https://github.com/sorendorf14/QC-Application/wiki/Tall-Tower-QC-Application)
 - [QC app GUI ???? ](https://github.com/sorendorf14/QC-Application/wiki/QC-Application-GUI-Explanation-overview)
 - [Trouble Shooting](https://github.com/sorendorf14/QC-Application/wiki/Troubleshooting)
 - [Input File Information](https://github.com/sorendorf14/QC-Application/blob/main/input_files/README.md)
