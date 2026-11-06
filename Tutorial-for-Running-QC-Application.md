@@ -69,6 +69,7 @@ A zoomed out figure of the GUI is below showing more parts of the code. A detail
 
 _Fig #: zoomed out version of the GUI which allows you to see the most relevant parts of the app (most important?) _
 
+It is possible to close your computer and open it again for QCing on this app, but if the code is stopped in the terminal, your computer shuts down, or there is another issue I recommend saving the data before you stop just in case. 
 When you are finished with the app, navigate to the terminal/PowerShell Prompt window and press `Ctrl` and `C` at the same time. This will properly close the app and you will be able to type in the terminal window. If you close the terminal window, you will have to follow all of these instructions again - you need to activate the virtual environment each time you open a new terminal window or deactivate the environment! You can deactivate the virtual environment by typing `conda deactivate`.
 
 
