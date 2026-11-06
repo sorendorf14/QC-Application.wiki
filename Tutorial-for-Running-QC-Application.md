@@ -33,7 +33,6 @@ Examples of what the input would look like for plotting the previous month, next
 
 <img width="800" height="78" alt="inputdata_both" src="https://github.com/user-attachments/assets/0d785156-2529-4584-be74-905aee15c1d7" />
 
-
 When you input all information, the following image should be similar to what the terminal input should look like. **NOTE: This is for the standard AWS QC version of the app.**
 
 <img width="800" height="151" alt="terminal_input" src="https://github.com/user-attachments/assets/4c62a83f-18a8-4b92-adf1-6ef1e620599b" />
@@ -59,9 +58,7 @@ The page should like the following screenshot. I will be referring to the extern
 
 <img width="960" height="468" alt="std_opening_app" src="https://github.com/user-attachments/assets/a4ec4b8f-c326-4ea1-bd0d-4eb2e3af69ce" />
 
-_Fig #: the image of the GUI when opening _
-
-If it does not load and look similar Fig #., please see the [troubleshooting]() wiki to try and solve any issues. Unless changes are made to the code, both temperature and pressure will automatically be opened. 
+If it does not load and look similar to the above figure, please see the [troubleshooting]() wiki to try and solve any issues. Unless changes are made to the code, both temperature and pressure will automatically be opened. 
 
 A zoomed out figure of the GUI is below showing more parts of the code. A detailed explanation of each part of the standard AWS GUI and how to move around the app is in the [QC app GUI overview wiki](). Detailed information about the tall tower version of the code and GUI is detailed in the [tall tower gui overview wiki](). Information on how to remove data is located in [remove data wiki ]().
 
