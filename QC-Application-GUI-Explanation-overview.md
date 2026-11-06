@@ -17,7 +17,7 @@ Example with changing the marker size to two (2)
 
 <img width="612" height="246" alt="plotly_markersize2" src="https://github.com/user-attachments/assets/c9352616-23fa-4d77-a9a2-aad25e27828a" />
 
-Example with changing the marker size to 16
+Example with changing the marker size to 16.
 
 <img width="609" height="234" alt="plotly_markersize16" src="https://github.com/user-attachments/assets/bbec28df-ee10-4f63-9c68-3921a4d327fb" />
 
@@ -34,12 +34,9 @@ The following example shows two (2) days of data and is centered on the 15th of 
 You are also able to set the y-axis limits for each variable. As in the x-axis modifications, the axes will not reset when there are changes in plotting. 
 <img width="1200" height="522" alt="yaxis_redbox" src="https://github.com/user-attachments/assets/52cdb207-2de4-4de9-b36f-b056a089c3b0" />
 
-
-
-The next section gives you the ability to turn on and off the "rules." The rules are explained in the [rules wiki](). The data points marked under the rules are not automatically removed. You must still select them to remove them! The default option is to show the "rules."
+The next section gives you the ability to turn on and off the "rules." The rules are explained in the [rules wiki](https://github.com/sorendorf14/QC-Application/wiki/Explanation-of-Rules). The data points marked under the rules are not automatically removed. You must still select them to remove them! The default option is to show the "rules."
 
 <img width="1200" height="513" alt="rules_redbox" src="https://github.com/user-attachments/assets/b8cb5eec-2125-41c5-a712-14f44076fb97" />
-
 
 The following image shows how the colors of plot changes when you turn on (top) or turn off (bottom) the rules: 
 <img width="1200" height="779" alt="rm_rules_zoom" src="https://github.com/user-attachments/assets/cba7c1f0-c551-44bd-a706-3d0f88a8388d" />
@@ -49,19 +46,28 @@ Theres a menu (control?) bar that is standard to plotly graphs if you have used 
 
 From left to right, the icons are save image, zoom (by drawing a box), pan, box select, lasso select, zoom in, zoom out, autoscale, and reset axes. You will be able to see what they are titled if you hover over the icon. I would highly recommend testing how each work before starting the QC process. 
 
-<img width="200" height="29" alt="dwldpng" src="https://github.com/user-attachments/assets/71966f75-06a5-498f-b91a-57cfe307d314" />: Download plot as a png. Only saves the plot picture as it looks right now, no metadata or text files. <img width="131" height="29" alt="zoom_icon" src="https://github.com/user-attachments/assets/1f978ebd-0658-4465-a6f9-809434747d75" />: Zoom in by drawing a box over a section of data.
+<img width="200" height="29" alt="dwldpng" src="https://github.com/user-attachments/assets/71966f75-06a5-498f-b91a-57cfe307d314" />: Download plot as a png. Only saves the plot picture as it looks right now, no metadata or text files.
+
+ <img width="131" height="29" alt="zoom_icon" src="https://github.com/user-attachments/assets/1f978ebd-0658-4465-a6f9-809434747d75" />: Zoom in by drawing a box over a section of data.
+
 <img width="134" height="29" alt="pan_icon" src="https://github.com/user-attachments/assets/34672dc6-8c9a-45e5-aac6-5eae446772e6" />: Pan that allows you to move the plot(s) around in all directions. This is the default selection when opening the data or altering other parts of the plot. 
-<img width="133" height="29" alt="box_icon" src="https://github.com/user-attachments/assets/4c3d26ea-5894-49d7-bd90-ee41bb31e186" />: Box select. You use this icon to remove multiple data points at one time by dragging a box over the points you wish to remove. There is more information about this tool in the [remove data wiki]().
-<img width="131" height="29" alt="lasso_icon" src="https://github.com/user-attachments/assets/e41418ff-5a3a-47e4-b379-ed40291bd1e8" />: Lasso select. You use this icon to remove multiple data points at one time by drawing a shape over the points you wish to remove. There is more information about this tool in the [remove data wiki]().
+
+<img width="133" height="29" alt="box_icon" src="https://github.com/user-attachments/assets/4c3d26ea-5894-49d7-bd90-ee41bb31e186" />: Box select. You use this icon to remove multiple data points at one time by dragging a box over the points you wish to remove. There is more information about this tool in the [remove data wiki](https://github.com/sorendorf14/QC-Application/wiki/Removing-Data-Tutorial).
+
+<img width="131" height="29" alt="lasso_icon" src="https://github.com/user-attachments/assets/e41418ff-5a3a-47e4-b379-ed40291bd1e8" />: Lasso select. You use this icon to remove multiple data points at one time by drawing a shape over the points you wish to remove. There is more information about this tool in the [remove data wiki](https://github.com/sorendorf14/QC-Application/wiki/Removing-Data-Tutorial).
+
 <img width="131" height="29" alt="zoomin_icon" src="https://github.com/user-attachments/assets/b9d2e7d1-149c-401d-88eb-b0fc829b80b1" />: Standard zoom in when clicking this button. 
+
 <img width="133" height="29" alt="zoomout_icon" src="https://github.com/user-attachments/assets/84e923a2-210c-4ac9-aacc-af96c25b6ea9" />: Standard zoom out when clicking this button.
-Autoscale axes to fit. 
+
+<img width="132" height="29" alt="autoscale_icon" src="https://github.com/user-attachments/assets/19e2c092-fb9e-4717-aaaa-db4baa44af66" />: Autoscale axes to fit. 
+
 <img width="131" height="29" alt="resetaxes_img" src="https://github.com/user-attachments/assets/53b0d185-e623-43a2-88a2-7eadb960a09a" />: Reset axes to the default position
 
 The plot is the next part of the GUI. As stated previously, you can select which variables you wish to plot. **NOTE: Panel temperature will plot on the temperature subplot and in a sea green color. You will not be able to remove any panel temperature data.** 
 <img width="610" height="249" alt="paneltemp_temp_example" src="https://github.com/user-attachments/assets/f8af9cf9-88d5-447f-820b-05c132bcf3be" />
 
-All variables will be black color for the standard data. The data marked by the "rules" (see below and [rules wiki]() for more information) will be magenta. Data selected for removal will be dark grey, while the previous and next plotted months will be light grey as shown in the next plots. 
+All variables will be black color for the standard data. The data marked by the "rules" (see below and [rules wiki](https://github.com/sorendorf14/QC-Application/wiki/Explanation-of-Rules) for more information) will be magenta. Data selected for removal will be dark grey, while the previous and next plotted months will be light grey as shown in the next plots. 
 
 If you choose to plot the last few days of the previous month's data, you will see the light grey in the timeseries:
  <img width="609" height="186" alt="prevmonth_qc" src="https://github.com/user-attachments/assets/43db08a5-6a14-4fd4-98f0-e2d5e4345b22" />
@@ -70,45 +76,34 @@ If you choose to plot the first few days of the next month's data, you will see 
 If you choose to plot the last few days of the previous month's data and the first few days of the next month's data, you will see the light grey in the timeseries: 
 <img width="604" height="186" alt="bothmonths_QC" src="https://github.com/user-attachments/assets/fa2d1a3d-6e7c-4119-a2e2-8dbeb6a29e86" />
 
-hover panel 
+<img width="1200" height="594" alt="hoverbox_redbox" src="https://github.com/user-attachments/assets/5eb54192-8aa1-480f-a07d-78e3b1f87a22" />The hover panel gives all the information for all the variables when you hover over one data point. In the standard AWS version, the hover panel gives the information for the date, time, temperature, pressure, wind speed, wind direction, relative humidity, delta temperature, and the observation ID number at the time that you are hovering over. There are multiple levels in the tall tower AWS version that will be discussed in the [tall tower wiki](https://github.com/sorendorf14/QC-Application/wiki/Tall-Tower-QC-Application).
 <img width="139" height="110" alt="hover_panel" src="https://github.com/user-attachments/assets/b306dfee-53de-4cdc-b639-cceba08f7f53" />
 
-<img width="131" height="27" alt="lasso_icon" src="https://github.com/user-attachments/assets/04950c3e-f375-4d48-a25f-a4d862e715f6" />
+Next to the hover panel, there is a box that number of data points that were selected to be removed.
+<img width="1200" height="594" alt="selpts_redbox" src="https://github.com/user-attachments/assets/128c6ec1-6532-48ac-b642-815e28dbc2df" />
 
-<img width="134" height="29" alt="pan_icon" src="https://github.com/user-attachments/assets/1e083861-1c11-4c4c-b6bc-fbfe2144bd3d" />
+Next to the hover panel and data removal box, there is an undo button, a reset button, and a save data button. 
+<img width="1200" height="594" alt="buttons_redbox" src="https://github.com/user-attachments/assets/e29d2bb1-3a00-41b9-9a36-318a78e757f5" />
 
-<img width="953" height="291" alt="qcreload_prestemp" src="https://github.com/user-attachments/assets/4dd41cc8-8c57-4319-8871-8c2cb9397b78" />
-<img width="131" height="29" alt="zoom_icon" src="https://github.com/user-attachments/assets/757de9a8-4acd-4402-a048-563feb306744" />
+The undo button reverses the last data point that was selected. **NOTE: There is currently an issue where ONLY the last data point is removed, including with using box and lasso select. It will not reverse the entire box/lasso selection. This will be addressed in future releases.** The reset button reverts the plots and change logs to the original values - it will erase/reset all progress to the original values. The save data button is the button that saves and outputs the QC'ed files, the change log, the QC data table csv, and the raw file that records all that was removed in this QC session. You can complete this at the end of QCing a station, or you can do this if you haven't finished and just wish to save your progress. You will be able to reload your progress using the reload data option if you wish to look back at what you have done or redo your QC and such. See [tutorial for running QC application](https://github.com/sorendorf14/QC-Application/wiki/Tutorial-for-Running-QC-Application) for more information on reloading the data and [file organization wiki](https://github.com/sorendorf14/QC-Application/wiki/File-Organization-and-Setup) and [output file readme](https://github.com/sorendorf14/QC-Application/blob/main/output_files/README.md) for more information on the files that are output when saving.  It is possible to close your computer and open it again for QCing on this app, but if the code is stopped in the terminal, your computer shuts down, or there is another issue I recommend saving the data before you stop just in case.
 
-<img width="960" height="281" alt="qcreload_temp_wspd_wdir" src="https://github.com/user-attachments/assets/1cd8dd2e-76a6-44b2-b52f-6052005ba709" />
+When you save the data, there may be a pop up asking for permission to save files. This is usually on google chrome and it is for the two change log and the QC log csv files that are output and saved in your Downloads folder (or wherever else internet downloads are saved on your computer; see [output files readme](https://github.com/sorendorf14/QC-Application/blob/main/output_files/README.md) for more information). These are mainly backup files for QC data in case we overwrite or want to see the progress of our changes. The QC'ed output files that are the final files are saved in the output paths that you defined in `filenames.csv`.
 
-<img width="131" height="27" alt="resetaxes_img" src="https://github.com/user-attachments/assets/13449502-95df-48f2-9068-6ff6ef9a618c" />
+Underneath the previous section, the change log will appear when you begin to remove data. 
+<img width="1200" height="594" alt="changelog_redbox" src="https://github.com/user-attachments/assets/f7ce0f9c-5ac4-4f2d-82c7-7cc2552797a3" />
 
-<img width="1200" height="779" alt="rm_rules_zoom" src="https://github.com/user-attachments/assets/4041b2f6-2f5f-4f4e-84b9-75df7568fbe1" />
+When you first open the app, you will not be able to see anything except for the header of the table. When you QC data, it will populate the table with the information about the selected data point(s). It lists the date and time of the data point removed, what variable was removed, what the original value was and what value was replaced.
+<img width="441" height="86" alt="changelog" src="https://github.com/user-attachments/assets/fabacda2-7347-4530-81df-f6c441efb973" />
 
-<img width="612" height="233" alt="zoom1_startmonth" src="https://github.com/user-attachments/assets/968e7847-758e-4174-949e-5b0ae78bcdf0" />
+This is especially helpful when you are deselecting data (adding the data back in) after you reload previously QC'ed data. There is more information about data removal in the [data removal tutorial](https://github.com/sorendorf14/QC-Application/wiki/Removing-Data-Tutorial).
 
-<img width="131" height="29" alt="zoomin_icon" src="https://github.com/user-attachments/assets/f323e65f-bbb7-4ddc-a657-b04d3d055102" />
+There is a data table underneath the change log that is a record of all the information utilized in the app.
+<img width="1200" height="594" alt="df_redbox" src="https://github.com/user-attachments/assets/ee274bbb-ccc1-4947-983d-3947b44bf385" />
 
-<img width="133" height="28" alt="zoomout_icon" src="https://github.com/user-attachments/assets/b54d2586-cd06-49c3-8371-41a88060f760" />
+This will be output in the QC log file, but you do not need to focus on this table. It is kept here for use in the app, and isn't necessary to your QC performance. 
 
-
-change table
-<img width="567" height="48" alt="save_data_panel" src="https://github.com/user-attachments/assets/de58b88e-b9eb-49d5-a922-5d7e10f49d6d" />
-
-<img width="1200" height="158" alt="change_data_table" src="https://github.com/user-attachments/assets/d84827d1-3feb-411f-9852-0f8dd0a6e89a" />
-
-<img width="567" height="48" alt="save_data_panel" src="https://github.com/user-attachments/assets/562dc500-660e-4563-8c4a-74a44b46d770" />
-
-<img width="953" height="291" alt="qcreload_prestemp" src="https://github.com/user-attachments/assets/42fc744a-56ee-4b60-a903-f417087c0538" />
-
-<img width="441" height="86" alt="changelog" src="https://github.com/user-attachments/assets/69c69242-4aa9-4000-abd6-3a77304b1d95" />
+The GUI for tall tower is almost exactly the same as the standard GUI. However, there are some changes in the hover data information and the variables that are detailed in the [tall tower wiki](https://github.com/sorendorf14/QC-Application/wiki/Tall-Tower-QC-Application). Now that you have an idea of what each part of the GUI does, you can move on to the [remove data tutorial](https://github.com/sorendorf14/QC-Application/wiki/Removing-Data-Tutorial). 
 
 
-<img width="1200" height="779" alt="rm_rules_zoom" src="https://github.com/user-attachments/assets/0b9b1c2f-dc80-4aca-bdad-d9af6a3525d1" />
-
-figurex: zoomed in removal of rules rh
-
-<img width="960" height="281" alt="qcreload_temp_wspd_wdir" src="https://github.com/user-attachments/assets/cc128bd7-7afe-49f4-b56a-15110aabc09b" />
 
 
