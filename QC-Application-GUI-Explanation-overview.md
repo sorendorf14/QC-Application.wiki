@@ -4,7 +4,7 @@ After following the [tutorial for running the QC app](https://github.com/sorendo
 
 Pressure and temperature will automatically be selected and plot when properly loaded (given there are temperature and pressure data on your station). You can select which variables you would like to see by selecting or deselecting the variables located in the red box. 
 
-<img width="1200" height="515" alt="app_var_redbox" src="https://github.com/user-attachments/assets/992758ec-608d-400d-b62b-dec421fb8fb4" />
+<img width="1000" height="415" alt="app_var_redbox" src="https://github.com/user-attachments/assets/992758ec-608d-400d-b62b-dec421fb8fb4" />
 
 The next part of the GUI is the information for what you have loaded in for QCing. The information in the red box reads the station name, station ID, month, and year for the loaded data. 
 
