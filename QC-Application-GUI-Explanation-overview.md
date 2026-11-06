@@ -11,15 +11,12 @@ The next part of the GUI is the information for what you have loaded in for QCin
 <img width="1000" height="415" alt="name_info_redbox" src="https://github.com/user-attachments/assets/e695300e-4d10-47b0-a3f9-e76b55646518" />
 
 To change the marker size, you can select in the area in the next figure. It defaults at size six (6). 
-
 <img width="1000" height="415" alt="markersize_redbox" src="https://github.com/user-attachments/assets/fdb1decd-a3ba-4c7d-831c-a0d9ba8f4b3e" />
 
 Example with changing the marker size to two (2)
-
 <img width="612" height="246" alt="plotly_markersize2" src="https://github.com/user-attachments/assets/c9352616-23fa-4d77-a9a2-aad25e27828a" />
 
 Example with changing the marker size to 16.
-
 <img width="609" height="234" alt="plotly_markersize16" src="https://github.com/user-attachments/assets/bbec28df-ee10-4f63-9c68-3921a4d327fb" />
 
 There are multiple ways to zoom in on the data, but the one that is the easiest is the next section of the GUI.
