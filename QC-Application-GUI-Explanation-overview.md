@@ -70,31 +70,27 @@ If you choose to plot the first few days of the next month's data, you will see 
 If you choose to plot the last few days of the previous month's data and the first few days of the next month's data, you will see the light grey in the timeseries: 
 <img width="604" height="186" alt="bothmonths_QC" src="https://github.com/user-attachments/assets/fa2d1a3d-6e7c-4119-a2e2-8dbeb6a29e86" />
 
-
-
-
-<img width="567" height="48" alt="save_data_panel" src="https://github.com/user-attachments/assets/562dc500-660e-4563-8c4a-74a44b46d770" />
-
-<img width="953" height="291" alt="qcreload_prestemp" src="https://github.com/user-attachments/assets/42fc744a-56ee-4b60-a903-f417087c0538" />
-
 hover panel 
 <img width="139" height="110" alt="hover_panel" src="https://github.com/user-attachments/assets/b306dfee-53de-4cdc-b639-cceba08f7f53" />
 
-
-
 <img width="131" height="27" alt="lasso_icon" src="https://github.com/user-attachments/assets/04950c3e-f375-4d48-a25f-a4d862e715f6" />
+
 <img width="134" height="29" alt="pan_icon" src="https://github.com/user-attachments/assets/1e083861-1c11-4c4c-b6bc-fbfe2144bd3d" />
+
 <img width="953" height="291" alt="qcreload_prestemp" src="https://github.com/user-attachments/assets/4dd41cc8-8c57-4319-8871-8c2cb9397b78" />
 <img width="131" height="29" alt="zoom_icon" src="https://github.com/user-attachments/assets/757de9a8-4acd-4402-a048-563feb306744" />
 
 <img width="960" height="281" alt="qcreload_temp_wspd_wdir" src="https://github.com/user-attachments/assets/1cd8dd2e-76a6-44b2-b52f-6052005ba709" />
+
 <img width="131" height="27" alt="resetaxes_img" src="https://github.com/user-attachments/assets/13449502-95df-48f2-9068-6ff6ef9a618c" />
+
 <img width="1200" height="779" alt="rm_rules_zoom" src="https://github.com/user-attachments/assets/4041b2f6-2f5f-4f4e-84b9-75df7568fbe1" />
+
 <img width="612" height="233" alt="zoom1_startmonth" src="https://github.com/user-attachments/assets/968e7847-758e-4174-949e-5b0ae78bcdf0" />
+
 <img width="131" height="29" alt="zoomin_icon" src="https://github.com/user-attachments/assets/f323e65f-bbb7-4ddc-a657-b04d3d055102" />
+
 <img width="133" height="28" alt="zoomout_icon" src="https://github.com/user-attachments/assets/b54d2586-cd06-49c3-8371-41a88060f760" />
-
-
 
 
 change table
@@ -102,7 +98,9 @@ change table
 
 <img width="1200" height="158" alt="change_data_table" src="https://github.com/user-attachments/assets/d84827d1-3feb-411f-9852-0f8dd0a6e89a" />
 
+<img width="567" height="48" alt="save_data_panel" src="https://github.com/user-attachments/assets/562dc500-660e-4563-8c4a-74a44b46d770" />
 
+<img width="953" height="291" alt="qcreload_prestemp" src="https://github.com/user-attachments/assets/42fc744a-56ee-4b60-a903-f417087c0538" />
 
 <img width="441" height="86" alt="changelog" src="https://github.com/user-attachments/assets/69c69242-4aa9-4000-abd6-3a77304b1d95" />
 
@@ -110,6 +108,7 @@ change table
 <img width="1200" height="779" alt="rm_rules_zoom" src="https://github.com/user-attachments/assets/0b9b1c2f-dc80-4aca-bdad-d9af6a3525d1" />
 
 figurex: zoomed in removal of rules rh
+
 <img width="960" height="281" alt="qcreload_temp_wspd_wdir" src="https://github.com/user-attachments/assets/cc128bd7-7afe-49f4-b56a-15110aabc09b" />
 
 
