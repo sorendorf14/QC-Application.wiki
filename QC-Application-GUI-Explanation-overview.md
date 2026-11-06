@@ -71,7 +71,7 @@ All variables will be black color for the standard data. The data marked by the 
 
 If you choose to plot the last few days of the previous month's data, you will see the light grey in the timeseries:
 
- <img width="609" height="186" alt="prevmonth_qc" src="https://github.com/user-attachments/assets/43db08a5-6a14-4fd4-98f0-e2d5e4345b22" />
+<img width="609" height="186" alt="prevmonth_qc" src="https://github.com/user-attachments/assets/43db08a5-6a14-4fd4-98f0-e2d5e4345b22" />
 
 If you choose to plot the first few days of the next month's data, you will see the light grey in the timeseries:
 
@@ -81,7 +81,9 @@ If you choose to plot the last few days of the previous month's data and the fir
 
 <img width="604" height="186" alt="bothmonths_QC" src="https://github.com/user-attachments/assets/fa2d1a3d-6e7c-4119-a2e2-8dbeb6a29e86" />
 
-<img width="1000" height="494" alt="hoverbox_redbox" src="https://github.com/user-attachments/assets/5eb54192-8aa1-480f-a07d-78e3b1f87a22" />The hover panel gives all the information for all the variables when you hover over one data point. In the standard AWS version, the hover panel gives the information for the date, time, temperature, pressure, wind speed, wind direction, relative humidity, delta temperature, and the observation ID number at the time that you are hovering over. There are multiple levels in the tall tower AWS version that will be discussed in the [tall tower wiki](https://github.com/sorendorf14/QC-Application/wiki/Tall-Tower-QC-Application).
+<img width="1000" height="494" alt="hoverbox_redbox" src="https://github.com/user-attachments/assets/5eb54192-8aa1-480f-a07d-78e3b1f87a22" />
+The hover panel gives all the information for all the variables when you hover over one data point. In the standard AWS version, the hover panel gives the information for the date, time, temperature, pressure, wind speed, wind direction, relative humidity, delta temperature, and the observation ID number at the time that you are hovering over. There are multiple levels in the tall tower AWS version that will be discussed in the [tall tower wiki](https://github.com/sorendorf14/QC-Application/wiki/Tall-Tower-QC-Application).
+
 <img width="139" height="110" alt="hover_panel" src="https://github.com/user-attachments/assets/b306dfee-53de-4cdc-b639-cceba08f7f53" />
 
 Next to the hover panel, there is a box that number of data points that were selected to be removed.
@@ -108,7 +110,3 @@ There is a data table underneath the change log that is a record of all the info
 This will be output in the QC log file, but you do not need to focus on this table. It is kept here for use in the app, and isn't necessary to your QC performance. 
 
 The GUI for tall tower is almost exactly the same as the standard GUI. However, there are some changes in the hover data information and the variables that are detailed in the [tall tower wiki](https://github.com/sorendorf14/QC-Application/wiki/Tall-Tower-QC-Application). Now that you have an idea of what each part of the GUI does, you can move on to the [remove data tutorial](https://github.com/sorendorf14/QC-Application/wiki/Removing-Data-Tutorial). 
-
-
-
-
