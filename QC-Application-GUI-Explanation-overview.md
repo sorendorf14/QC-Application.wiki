@@ -39,7 +39,7 @@ The next section gives you the ability to turn on and off the "rules." The rules
 
 The following image shows how the colors of plot changes when you turn on (top) or turn off (bottom) the rules: 
 
-<img width="1000" height="679" alt="rm_rules_zoom" src="https://github.com/user-attachments/assets/cba7c1f0-c551-44bd-a706-3d0f88a8388d" />
+<img width="1000" height="529" alt="rm_rules_zoom" src="https://github.com/user-attachments/assets/cba7c1f0-c551-44bd-a706-3d0f88a8388d" />
 
 Theres a menu (control?) bar that is standard to plotly graphs if you have used it before. These allow you to move around on the plots, change the use mode (e.g., remove data or pan), zoom in/out, save an image. If you haven't there is an explanation of what each icon does. 
 <img width="1000" height="438" alt="bar_redbox" src="https://github.com/user-attachments/assets/0856e977-f6ef-4f28-9634-80f97908bb08" />
@@ -65,6 +65,7 @@ From left to right, the icons are save image, zoom (by drawing a box), pan, box 
 <img width="131" height="29" alt="resetaxes_img" src="https://github.com/user-attachments/assets/53b0d185-e623-43a2-88a2-7eadb960a09a" />: Reset axes to the default position
 
 The plot is the next part of the GUI. As stated previously, you can select which variables you wish to plot. **NOTE: Panel temperature will plot on the temperature subplot and in a sea green color. You will not be able to remove any panel temperature data.** 
+
 <img width="610" height="249" alt="paneltemp_temp_example" src="https://github.com/user-attachments/assets/f8af9cf9-88d5-447f-820b-05c132bcf3be" />
 
 All variables will be black color for the standard data. The data marked by the "rules" (see below and [rules wiki](https://github.com/sorendorf14/QC-Application/wiki/Explanation-of-Rules) for more information) will be magenta. Data selected for removal will be dark grey, while the previous and next plotted months will be light grey as shown in the next plots. 
@@ -82,7 +83,8 @@ If you choose to plot the last few days of the previous month's data and the fir
 <img width="604" height="186" alt="bothmonths_QC" src="https://github.com/user-attachments/assets/fa2d1a3d-6e7c-4119-a2e2-8dbeb6a29e86" />
 
 <img width="1000" height="494" alt="hoverbox_redbox" src="https://github.com/user-attachments/assets/5eb54192-8aa1-480f-a07d-78e3b1f87a22" />
-The hover panel gives all the information for all the variables when you hover over one data point. In the standard AWS version, the hover panel gives the information for the date, time, temperature, pressure, wind speed, wind direction, relative humidity, delta temperature, and the observation ID number at the time that you are hovering over. There are multiple levels in the tall tower AWS version that will be discussed in the [tall tower wiki](https://github.com/sorendorf14/QC-Application/wiki/Tall-Tower-QC-Application).
+
+The hover panel gives all the information for all the variables when you hover over one data point. In the standard AWS version, the hover panel gives the information for the date, time, temperature, pressure, wind speed, wind direction, relative humidity, delta temperature, and the observation ID number at the time that you are hovering over. There are multiple levels in the tall tower AWS version that will be discussed in the[tall tower wiki](https://github.com/sorendorf14/QC-Application/wiki/Tall-Tower-QC-Application).
 
 <img width="139" height="110" alt="hover_panel" src="https://github.com/user-attachments/assets/b306dfee-53de-4cdc-b639-cceba08f7f53" />
 
