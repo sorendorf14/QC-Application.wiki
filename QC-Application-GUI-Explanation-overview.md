@@ -2,19 +2,23 @@ After following the [tutorial for running the QC app](https://github.com/sorendo
 
 <img width="602" height="341" alt="std_entireapp_zoomout" src="https://github.com/user-attachments/assets/69042d0f-a91c-4ff6-93db-fda06a32abef" />
 
-Pressure and temperature will automatically be selected and plot when properly loaded (given there are temperature and pressure data on your station). You can select which variables you would like to see by selecting or deselecting the variables located in the red box. **NOTE: Panel temperature will plot on the temperature subplot and a sea green color. You will not be able to remove any panel temperature data.** All variables will be black color for the standard data. The data marked by the "rules" (see below and [rules wiki]() for more information) will be magenta. Data selected for removal will be dark grey, while the previous and next plotted months will be light grey. 
+Pressure and temperature will automatically be selected and plot when properly loaded (given there are temperature and pressure data on your station). You can select which variables you would like to see by selecting or deselecting the variables located in the red box. 
 
 <img width="1200" height="515" alt="app_var_redbox" src="https://github.com/user-attachments/assets/992758ec-608d-400d-b62b-dec421fb8fb4" />
 
 The next part of the GUI is the information for what you have loaded in for QCing. The information in the red box reads the station name, station ID, month, and year for the loaded data. 
-<img width="1200" height="365" alt="name_info_redbox" src="https://github.com/user-attachments/assets/e695300e-4d10-47b0-a3f9-e76b55646518" />
+<img width="1200" height="515" alt="name_info_redbox" src="https://github.com/user-attachments/assets/e695300e-4d10-47b0-a3f9-e76b55646518" />
 
 To change the marker size, you can select in the area in the next figure. It defaults at size six (6). 
+
 <img width="1200" height="515" alt="markersize_redbox" src="https://github.com/user-attachments/assets/fdb1decd-a3ba-4c7d-831c-a0d9ba8f4b3e" />
 
 Example with changing the marker size to two (2)
+
 <img width="612" height="246" alt="plotly_markersize2" src="https://github.com/user-attachments/assets/c9352616-23fa-4d77-a9a2-aad25e27828a" />
+
 Example with changing the marker size to 16
+
 <img width="609" height="234" alt="plotly_markersize16" src="https://github.com/user-attachments/assets/bbec28df-ee10-4f63-9c68-3921a4d327fb" />
 
 There are multiple ways to zoom in on the data, but the one that is the easiest is the next section of the GUI.
@@ -41,20 +45,33 @@ The following image shows how the colors of plot changes when you turn on (top) 
 <img width="1200" height="779" alt="rm_rules_zoom" src="https://github.com/user-attachments/assets/cba7c1f0-c551-44bd-a706-3d0f88a8388d" />
 
 Theres a menu (control?) bar that is standard to plotly graphs if you have used it before. These allow you to move around on the plots, change the use mode (e.g., remove data or pan), zoom in/out, save an image. If you haven't there is an explanation of what each icon does. 
-<img width="5454" height="2342" alt="bar_redbox" src="https://github.com/user-attachments/assets/0856e977-f6ef-4f28-9634-80f97908bb08" />
+<img width="1200" height="538" alt="bar_redbox" src="https://github.com/user-attachments/assets/0856e977-f6ef-4f28-9634-80f97908bb08" />
 
 From left to right, the icons are save image, zoom (by drawing a box), pan, box select, lasso select, zoom in, zoom out, autoscale, and reset axes. You will be able to see what they are titled if you hover over the icon. I would highly recommend testing how each work before starting the QC process. 
 
-<img width="200" height="30" alt="dwldpng" src="https://github.com/user-attachments/assets/71966f75-06a5-498f-b91a-57cfe307d314" /><img width="131" height="29" alt="zoom_icon" src="https://github.com/user-attachments/assets/1f978ebd-0658-4465-a6f9-809434747d75" /><img width="134" height="29" alt="pan_icon" src="https://github.com/user-attachments/assets/34672dc6-8c9a-45e5-aac6-5eae446772e6" /><img width="133" height="32" alt="box_icon" src="https://github.com/user-attachments/assets/4c3d26ea-5894-49d7-bd90-ee41bb31e186" /><img width="131" height="27" alt="lasso_icon" src="https://github.com/user-attachments/assets/e41418ff-5a3a-47e4-b379-ed40291bd1e8" />
-<img width="131" height="29" alt="zoomin_icon" src="https://github.com/user-attachments/assets/b9d2e7d1-149c-401d-88eb-b0fc829b80b1" />
-<img width="133" height="28" alt="zoomout_icon" src="https://github.com/user-attachments/assets/84e923a2-210c-4ac9-aacc-af96c25b6ea9" />
-<img width="131" height="27" alt="resetaxes_img" src="https://github.com/user-attachments/assets/53b0d185-e623-43a2-88a2-7eadb960a09a" />
+<img width="200" height="29" alt="dwldpng" src="https://github.com/user-attachments/assets/71966f75-06a5-498f-b91a-57cfe307d314" />: Download plot as a png. Only saves the plot picture as it looks right now, no metadata or text files. <img width="131" height="29" alt="zoom_icon" src="https://github.com/user-attachments/assets/1f978ebd-0658-4465-a6f9-809434747d75" />: Zoom in by drawing a box over a section of data.
+<img width="134" height="29" alt="pan_icon" src="https://github.com/user-attachments/assets/34672dc6-8c9a-45e5-aac6-5eae446772e6" />: Pan that allows you to move the plot(s) around in all directions. This is the default selection when opening the data or altering other parts of the plot. 
+<img width="133" height="29" alt="box_icon" src="https://github.com/user-attachments/assets/4c3d26ea-5894-49d7-bd90-ee41bb31e186" />: Box select. You use this icon to remove multiple data points at one time by dragging a box over the points you wish to remove. There is more information about this tool in the [remove data wiki]().
+<img width="131" height="29" alt="lasso_icon" src="https://github.com/user-attachments/assets/e41418ff-5a3a-47e4-b379-ed40291bd1e8" />: Lasso select. You use this icon to remove multiple data points at one time by drawing a shape over the points you wish to remove. There is more information about this tool in the [remove data wiki]().
+<img width="131" height="29" alt="zoomin_icon" src="https://github.com/user-attachments/assets/b9d2e7d1-149c-401d-88eb-b0fc829b80b1" />: Standard zoom in when clicking this button. 
+<img width="133" height="29" alt="zoomout_icon" src="https://github.com/user-attachments/assets/84e923a2-210c-4ac9-aacc-af96c25b6ea9" />: Standard zoom out when clicking this button.
+Autoscale axes to fit. 
+<img width="131" height="29" alt="resetaxes_img" src="https://github.com/user-attachments/assets/53b0d185-e623-43a2-88a2-7eadb960a09a" />: Reset axes to the default position
+
+The plot is the next part of the GUI. As stated previously, you can select which variables you wish to plot. **NOTE: Panel temperature will plot on the temperature subplot and in a sea green color. You will not be able to remove any panel temperature data.** 
+<img width="610" height="249" alt="paneltemp_temp_example" src="https://github.com/user-attachments/assets/f8af9cf9-88d5-447f-820b-05c132bcf3be" />
+
+All variables will be black color for the standard data. The data marked by the "rules" (see below and [rules wiki]() for more information) will be magenta. Data selected for removal will be dark grey, while the previous and next plotted months will be light grey as shown in the next plots. 
+
+If you choose to plot the last few days of the previous month's data, you will see the light grey in the timeseries:
+ <img width="609" height="186" alt="prevmonth_qc" src="https://github.com/user-attachments/assets/43db08a5-6a14-4fd4-98f0-e2d5e4345b22" />
+If you choose to plot the first few days of the next month's data, you will see the light grey in the timeseries:
+<img width="603" height="183" alt="nextmonth_qx" src="https://github.com/user-attachments/assets/e8306608-f7b0-4119-babb-7d4d51fddcac" />
+If you choose to plot the last few days of the previous month's data and the first few days of the next month's data, you will see the light grey in the timeseries: 
+<img width="604" height="186" alt="bothmonths_QC" src="https://github.com/user-attachments/assets/fa2d1a3d-6e7c-4119-a2e2-8dbeb6a29e86" />
 
 
 
-
-
-<img width="519" height="215" alt="toppartofapp_infopanel" src="https://github.com/user-attachments/assets/99bcc595-40ba-421b-bf8c-c42573bc3169" />
 
 <img width="567" height="48" alt="save_data_panel" src="https://github.com/user-attachments/assets/562dc500-660e-4563-8c4a-74a44b46d770" />
 
@@ -77,42 +94,22 @@ hover panel
 <img width="131" height="29" alt="zoomin_icon" src="https://github.com/user-attachments/assets/f323e65f-bbb7-4ddc-a657-b04d3d055102" />
 <img width="133" height="28" alt="zoomout_icon" src="https://github.com/user-attachments/assets/b54d2586-cd06-49c3-8371-41a88060f760" />
 
-<img width="567" height="48" alt="save_data_panel" src="https://github.com/user-attachments/assets/de58b88e-b9eb-49d5-a922-5d7e10f49d6d" />
 
-<img width="603" height="183" alt="nextmonth_qx" src="https://github.com/user-attachments/assets/e8306608-f7b0-4119-babb-7d4d51fddcac" />
-<img width="610" height="249" alt="paneltemp_temp_example" src="https://github.com/user-attachments/assets/f8af9cf9-88d5-447f-820b-05c132bcf3be" />
-<img width="612" height="246" alt="plotly_markersize2" src="https://github.com/user-attachments/assets/98055951-c394-4b37-9819-cfb768458961" />
-<img width="609" height="234" alt="plotly_markersize16" src="https://github.com/user-attachments/assets/0414ca73-5f1e-47bf-953b-1ce1ed399f1d" />
-<img width="609" height="186" alt="prevmonth_qc" src="https://github.com/user-attachments/assets/43db08a5-6a14-4fd4-98f0-e2d5e4345b22" />
 
-Figure x: hover panel 
 
 change table
+<img width="567" height="48" alt="save_data_panel" src="https://github.com/user-attachments/assets/de58b88e-b9eb-49d5-a922-5d7e10f49d6d" />
 
 <img width="1200" height="158" alt="change_data_table" src="https://github.com/user-attachments/assets/d84827d1-3feb-411f-9852-0f8dd0a6e89a" />
 
-figure x: change 
 
-first half rules showed 
-
-<img width="1200" height="412" alt="showing_rules" src="https://github.com/user-attachments/assets/28d7be68-c1c9-4f74-9bf7-6e6d89b24820" />
-
-rules removing data
-<img width="613" height="233" alt="dayzoom_centerday15" src="https://github.com/user-attachments/assets/2a3a1f01-1019-4773-ac99-30e9f66a1d8c" />
-<img width="200" height="30" alt="dwldpng" src="https://github.com/user-attachments/assets/8a0899eb-f4f4-40e4-ac6c-29077c6ae066" />
 
 <img width="441" height="86" alt="changelog" src="https://github.com/user-attachments/assets/69c69242-4aa9-4000-abd6-3a77304b1d95" />
-<img width="133" height="32" alt="box_icon" src="https://github.com/user-attachments/assets/aaad6611-caac-4233-9ab1-8902b155dea5" />
 
-
-<img width="1200" height="408" alt="not_showing_rules" src="https://github.com/user-attachments/assets/14e9463d-a555-4834-ba25-66a5cd300464" />
-
-<img width="131" height="27" alt="lasso_icon" src="https://github.com/user-attachments/assets/7147652f-a4a4-4302-84ba-350b1ad7b043" />
 
 <img width="1200" height="779" alt="rm_rules_zoom" src="https://github.com/user-attachments/assets/0b9b1c2f-dc80-4aca-bdad-d9af6a3525d1" />
 
 figurex: zoomed in removal of rules rh
 <img width="960" height="281" alt="qcreload_temp_wspd_wdir" src="https://github.com/user-attachments/assets/cc128bd7-7afe-49f4-b56a-15110aabc09b" />
-<img width="612" height="246" alt="plotly_markersize2" src="https://github.com/user-attachments/assets/34493f2a-d1aa-4716-95e0-65df3321d2e5" />
-<img width="609" height="234" alt="plotly_markersize16" src="https://github.com/user-attachments/assets/89314b96-c7fc-4a68-981f-08a245eb0cb9" />
+
 
