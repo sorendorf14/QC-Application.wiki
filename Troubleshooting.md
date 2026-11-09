@@ -1,3 +1,4 @@
+ADD PHOTOS
 Troubleshooting:
 ModuleNotFoundError
 Look to step 10. It is likely that your environment is not properly activated. 
