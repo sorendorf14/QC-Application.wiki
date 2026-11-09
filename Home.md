@@ -7,7 +7,7 @@ This page includes information and tutorials for the Automatic Weather Station [
 1. [File Organization and Setup](https://github.com/sorendorf14/QC-Application/wiki/File-Organization-and-Setup)
 2. [Tutorial for Setting up Virtual Environment and Installing Required Dependencies](https://github.com/sorendorf14/QC-Application/wiki/Tutorial-for-Setting-Up-Virtual-Environment-and-Required-Dependencies)
 3. [Tutorial for Running QC Application](https://github.com/sorendorf14/QC-Application/wiki/Tutorial-for-Running-QC-Application)
-4. [QC Application GUI](https://github.com/sorendorf14/QC-Application/wiki/QC-Application-GUI-Explanation-overview) 
+4. [QC Application GUI Overview](https://github.com/sorendorf14/QC-Application/wiki/QC-Application-GUI-Explanation-overview) 
 5. [Explanation of Rules](https://github.com/sorendorf14/QC-Application/wiki/Explanation-of-Rules)
 6. [Removing Data Tutorial](https://github.com/sorendorf14/QC-Application/wiki/Removing-Data-Tutorial)
 
