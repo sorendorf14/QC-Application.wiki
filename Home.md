@@ -3,7 +3,7 @@
 This page includes information and tutorials for the Automatic Weather Station [Quality Control (QC) application](https://github.com/sorendorf14/QC-Application). 
 
 ## QC Application User Documentation
-### Tutorials
+### Tutorials and Necessary Information 
 1. [File Organization and Setup](https://github.com/sorendorf14/QC-Application/wiki/File-Organization-and-Setup)
 2. [Tutorial for Setting up Virtual Environment and Installing Required Dependencies](https://github.com/sorendorf14/QC-Application/wiki/Tutorial-for-Setting-Up-Virtual-Environment-and-Required-Dependencies)
 3. [Tutorial for Running QC Application](https://github.com/sorendorf14/QC-Application/wiki/Tutorial-for-Running-QC-Application)
@@ -13,11 +13,10 @@ This page includes information and tutorials for the Automatic Weather Station [
 
 ### Useful Information
 - [Tall Tower Application Differences](https://github.com/sorendorf14/QC-Application/wiki/Tall-Tower-QC-Application)
-- [QC Application GUI](https://github.com/sorendorf14/QC-Application/wiki/QC-Application-GUI-Explanation-overview)
 - [Trouble Shooting](https://github.com/sorendorf14/QC-Application/wiki/Troubleshooting)
 - [Input File Information](https://github.com/sorendorf14/QC-Application/blob/main/input_files/README.md)
 - [Output File Information](https://github.com/sorendorf14/QC-Application/blob/main/output_files/README.md)
-- [Rules Explanation](https://github.com/sorendorf14/QC-Application/wiki/Explanation-of-Rules)
+
 
 ## QC Application User Support Information
 
