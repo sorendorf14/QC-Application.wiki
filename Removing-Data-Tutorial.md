@@ -17,6 +17,13 @@ There are issues with the functionality of deselecting a data point which you mi
 If you want to remove (or de-select) multiple points at the same time, you can using both box select and lasso select. With box select, you will select data points by dragging a box:
 <img width="1080" height="608" alt="boxsel" src="https://github.com/user-attachments/assets/5b9dbec1-aec1-41c1-a9cd-82f483c394e0" />
 
+The previous example is for wind speed. In this app, when wind speed is remove, wind direction at the corresponding time is also removed (and vice versa if you remove wind direction). You can see both of them removed in the change log and they will also be marked as removed in the wind direction plot. Additionally, when temperature is removed, delta temperature is also removed. The wind speed and wind direction the same for all levels in the tall tower QC app where the wind speed/direction are removed for the same level, but there is not any temperature sections removed. A zoomed in depiction of how both the wind speed and wind direction are removed after selecting them for removal.  
+
+<img width="950" height="1000" alt="rmdata_b4_after_wspd_wdir" src="https://github.com/user-attachments/assets/57862231-61f1-4ba6-aab4-dffbef1b8936" />
+<img width="612" height="197" alt="wspd_wdir_boxsel_rm" src="https://github.com/user-attachments/assets/f2323169-f85d-4e2c-a65f-af270b50ada3" />
+
+You can remove the box (without deselecting the points) by double clicking inside or on the edges of the box. **Note: You usually have to be in box select to remove the box.**
+
 Lasso select is similar, except you can drag the shape that you wish to use:
 
 <img width="1080" height="608" alt="lasso_sel" src="https://github.com/user-attachments/assets/be25b4ca-308d-4845-9fa2-dfc8575b22ef" />
@@ -25,31 +32,21 @@ You can use both of these to de-select previously removed data, as exemplified b
 
 <img width="1080" height="608" alt="lasso_desel" src="https://github.com/user-attachments/assets/347c97b7-be8f-4589-b3ea-e0d3d4a4f208" />
 
-Look to the QC [gui](https://github.com/sorendorf14/QC-Application/wiki/QC-Application-GUI-Explanation-overview) explanation page to get more information on how to use the GUI and look at the [tall tower explanation]() to learn the differences between the standard and TT qc apps
- 
+You can use all of these methods to select or deselect the data. You do not need to use the same method to de-select as you did for selection. 
 
+Look to the QC [gui](https://github.com/sorendorf14/QC-Application/wiki/QC-Application-GUI-Explanation-overview) explanation page to get more information on how to use the GUI and look at the [tall tower explanation]() to learn the differences between the standard and TT QC apps.
 
+Another way to de-select or undo previously selected data is using the undo button. [This **ONLY** removes the last value in the change log.](https://github.com/sorendorf14/QC-Application/issues)
 <img width="1080" height="608" alt="undo" src="https://github.com/user-attachments/assets/3f1a029f-24b1-4e7e-a43e-bd04bd4cd1a0" />
-<img width="1080" height="608" alt="boxsel" src="https://github.com/user-attachments/assets/56f32cbd-27be-4783-918e-1114b577eebe" />
 
-<img width="1080" height="608" alt="lasso_sel" src="https://github.com/user-attachments/assets/be25b4ca-308d-4845-9fa2-dfc8575b22ef" />
+Panel temperature, voltage, previous and next months cannot have data removed. you may get an error about it but it shouldn't break your code. If you wanted to qc this data, you would have to go and edit this code. 
 
-Panel temperature, voltage, previous and next months cannot have data removed. you may get an error about it but it shouldn't break your code. if you wanted to qc this data, you would have to go and edit this code. 
+When you reload data that have already been QC'ed, the removed data points are marked in light blue as shown in the following example. 
 
-<img width="960" height="281" alt="qcreload_temp_wspd_wdir" src="https://github.com/user-attachments/assets/cca6a719-0e21-477a-88f3-2c4b4879c07a" />
-<img width="131" height="27" alt="lasso_icon" src="https://github.com/user-attachments/assets/ce5733d9-0a62-44dd-9a04-230cc2a4db68" />
-<img width="441" height="86" alt="changelog" src="https://github.com/user-attachments/assets/b37f8e62-9f31-4e5c-87f0-34840703cf00" />
-<img width="609" height="84" alt="boxsel_rmdata_wspd" src="https://github.com/user-attachments/assets/c599333a-49f1-4601-8a6a-6fee943ba670" />
-<img width="133" height="32" alt="box_icon" src="https://github.com/user-attachments/assets/84e634c5-1007-4f1e-b22b-e77ab08f0a4b" />
-<img width="1000" height="421" alt="b4_after_wspd_rmdata" src="https://github.com/user-attachments/assets/346789ca-f074-4af5-8c76-5e2cbff6811f" />
-<img width="612" height="299" alt="changelog_rmdata_wspd_wdir" src="https://github.com/user-attachments/assets/4ee4fc74-1a3b-43a3-9f28-fec9a7b15459" />
 <img width="953" height="291" alt="qcreload_prestemp" src="https://github.com/user-attachments/assets/79c83357-0f4f-4205-9430-3796b97cbf22" />
 
+There are still data points within the rules marked in magenta if they were not previously removed. 
 
-<img width="950" height="1000" alt="rmdata_b4_after_wspd_wdir" src="https://github.com/user-attachments/assets/57862231-61f1-4ba6-aab4-dffbef1b8936" />
-<img width="612" height="197" alt="wspd_wdir_boxsel_rm" src="https://github.com/user-attachments/assets/8260be93-3079-46b7-b6c4-11b321b44404" />
-<img width="609" height="195" alt="wspd_wdir_rmdata" src="https://github.com/user-attachments/assets/4500434d-ac72-4221-acd9-fb149f5a9b55" />
-<img width="1000" height="389" alt="wspd_wdir_std_rm" src="https://github.com/user-attachments/assets/400252f4-52eb-4f8e-b617-777269a869cf" />
 
-<img width="344" height="303" alt="zoom_wspd_wdir_boxsel" src="https://github.com/user-attachments/assets/0b640737-2da5-44a2-aee7-62580859c29d" />
+
 
