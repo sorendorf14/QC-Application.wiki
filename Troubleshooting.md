@@ -21,7 +21,7 @@ There is an issue with dash that just requires the app to be restarted and that 
 
 <img width="365" height="398" alt="duplicate_output_ts" src="https://github.com/user-attachments/assets/ea25bf9a-f55d-4d83-841e-b7369b7f83eb" />
 
-This can be solved by closing the GUI tab and restarting the code (`Ctrl-C` in the terminal and re-run the code). 
+This can be solved by closing the GUI tab and restarting the code (`Ctrl-C` in the terminal in use and re-run the code). 
 
 
 ## Duplicate Port Addresses In Use
