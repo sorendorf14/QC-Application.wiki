@@ -28,13 +28,14 @@ This can be solved by closing the GUI tab and restarting the code (`Ctrl-C` in t
 
 When there is an error message about an `Address Already In Use` under the code block:
 
-<img width="852" height="160" alt="port_ts_fix" src="https://github.com/user-attachments/assets/76db5725-385f-45e9-8ae5-04e46d61b800" />
+<img width="600" height="100" alt="port_ts" src="https://github.com/user-attachments/assets/595514fd-16ed-4973-ad93-eb8ae19bd77c" />
 
 It usually means that there is a terminal open with the code still running somewhere, the code was not closed properly, and/or the computer hasn’t been shut down between running the code. 
 
 To fix it find the terminal page where the code is running. If you cannot figure out where the code is running, you can solve this by editing some of the code. In the last line of code (relevant version for which method you are using), change the number that `port` is assigned (red outline) to a different number between 8800-8899.
 
-<img width="600" height="100" alt="port_ts" src="https://github.com/user-attachments/assets/595514fd-16ed-4973-ad93-eb8ae19bd77c" />
+<img width="852" height="160" alt="port_ts_fix" src="https://github.com/user-attachments/assets/76db5725-385f-45e9-8ae5-04e46d61b800" />
+
 
 ## Callback error updating ..download-pdf.children
 
