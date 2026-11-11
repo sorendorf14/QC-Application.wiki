@@ -1,5 +1,3 @@
-# Troubleshooting
-
 The majority of issues usually come from incorrect file paths and file formatting, but there are a few that aren't related to those. This wiki will discuss some of the common issues you may come across when running the code and how to resolve them.
 
 ## ModuleNotFoundError
